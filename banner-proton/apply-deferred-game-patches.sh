@@ -35,6 +35,7 @@ apply "$root/patches/wine-hotfixes/pending/ntdll-fixed-allocations-above-host-ad
 apply "$root/patches/wine-hotfixes/pending/ntdll-keep-libc-in-native-syscall-dispatch-range.patch"
 apply "$root/patches/wine-hotfixes/pending/ntdll-treat-syscalls-from-host-code-as-native.patch"
 apply "$root/patches/wine-hotfixes/pending/ntdll-retry-blocking-signals-dropped-by-a-tracer.patch"
+apply "$root/patches/wine-hotfixes/pending/ntdll-arm64-restore-fex-sve-predicates.patch"
 apply "$root/patches/wine-hotfixes/pending/ntdll-map-pe-header-from-file-under-emulation.patch"
 apply "$root/patches/wine-hotfixes/pending/ntdll-share-large-image-pages.patch"
 if [ -f "$root/FEX/CMakeLists.txt" ]; then
